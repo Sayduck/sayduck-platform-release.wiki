@@ -1,4 +1,4 @@
 * Product Transfer
-* Duplication on Forest
+* Duplication of the product
 * Permissions
 * Account quotas
