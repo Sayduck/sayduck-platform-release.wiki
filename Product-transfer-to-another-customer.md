@@ -1,5 +1,6 @@
-* Use "Transfer" button
-* Select the customer you need
+* Find the product you are looking for
+* Find "Transfer" button
+* Select the customer you need it to be transferred to
 ![image](https://user-images.githubusercontent.com/58690195/228893912-d641df6e-87c4-4f7a-a135-11545f5cc588.png)
 
 Note:
