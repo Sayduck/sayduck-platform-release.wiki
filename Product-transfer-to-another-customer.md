@@ -1,10 +1,10 @@
 * Find the product you are looking for by typing in the search
-* You should find and work only with the "Created" version (status column)
+* You should find and work only with the **"Created"** version (status column)
 ![image](https://user-images.githubusercontent.com/58690195/231130671-efbdda09-6dce-415f-8402-01171ea0eb28.png)
 
-* Find "Transfer" button (3rd step in the screenshot below)
+* Find **"Transfer"** button (3rd step in the screenshot below)
 * Select the customer you need it to be transferred to
-![image](https://user-images.githubusercontent.com/58690195/228893912-d641df6e-87c4-4f7a-a135-11545f5cc588.png)
+![image](https://user-images.githubusercontent.com/58690195/231133218-acef33e1-3fb1-4380-9c2d-81c9bb634f9e.png)
 
 Note:
 * Make sure all product versions that belong to this product moved correctly to the selected customer
