@@ -2,7 +2,7 @@
 * You should find and work only with the "Created" version (status column)
 ![image](https://user-images.githubusercontent.com/58690195/231130671-efbdda09-6dce-415f-8402-01171ea0eb28.png)
 
-* Find "Transfer" button
+* Find "Transfer" button (3rd step in the screenshot below)
 * Select the customer you need it to be transferred to
 ![image](https://user-images.githubusercontent.com/58690195/228893912-d641df6e-87c4-4f7a-a135-11545f5cc588.png)
 
