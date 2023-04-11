@@ -10,7 +10,8 @@ There are some cases when we need to “adjust” a live product in the tech tea
 
 ### All products (from the specific customer)
 Follow the screenshot steps:
-* Go to Customers, select the customer
+* Go to Customers
+* Select the customer
 * Go to the list of the products that belong to this customer
 * Select **"Action"**
 * Select **"Clear All Products Cache"**
