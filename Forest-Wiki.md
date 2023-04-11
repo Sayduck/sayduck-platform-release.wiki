@@ -9,13 +9,39 @@ Welcome to the Forest handling wiki!
 
 * Find **"Transfer"** button (3rd step in the screenshot below)
 * Select the customer you need it to be transferred to
+
 ![image](https://user-images.githubusercontent.com/58690195/231133218-acef33e1-3fb1-4380-9c2d-81c9bb634f9e.png)
 
 Note:
 * Make sure all product versions that belong to this product moved correctly to the selected customer
 
 Click on your product and the summary tab is loaded automatically, then go to **"Db all versions"**
+
 ![image](https://user-images.githubusercontent.com/58690195/231134871-ca7f5805-03d0-47cf-929b-7357d78fe7d6.png)
 
 ![image](https://user-images.githubusercontent.com/58690195/228896249-d82348b6-48e7-45d0-ac4d-055009efd7a2.png)
+
+# **Adding Permissions for customers**
+* Find "Customers" on your left hand side and find the customer by typing the name in the search
+
+![image](https://user-images.githubusercontent.com/58690195/231136333-d0ac5731-a8ea-4cfe-ba90-aec068ccf489.png)
+* All paying customers must have an active subscription (other accounts can be inactive already)
+
+![image](https://user-images.githubusercontent.com/58690195/231153156-0dd3950d-1fd2-4220-8951-2da03cdcd7ac.png)
+* Open the customer by clicking on its row (summary tab gets opened). Go to "Permissions.
+
+![image](https://user-images.githubusercontent.com/58690195/231137646-022dcf7f-0dbf-4636-9a1a-64b608fab540.png)
+* Check the existing permissions and search/add new ones by clicking on the **"Plus"** button
+
+![image](https://user-images.githubusercontent.com/58690195/231143707-05a2f90e-89ec-4c5d-88de-91eea3956355.png)
+* By clicking on the search bar, the drop-down appears or you can type it in.
+
+# **Removing Permissions for customers**
+* Prior steps are described in the permissions adding page
+* Select the permission you want to remove. Then go to **"Actions"**.
+**Attention:** select **"Dissociate the relationship"**
+
+![image](https://user-images.githubusercontent.com/58690195/231150773-2ead586c-244e-4d10-8b54-ff4562feefdf.png)
+
+
 
