@@ -9,6 +9,7 @@ There are some cases when we need to “adjust” a live product in the tech tea
 ![image](https://user-images.githubusercontent.com/58690195/231160664-fef504fb-791a-40cc-950f-96810371e662.png)
 
 ### All products (from the specific customer)
+Follow the screenshot steps:
 * Go to Customers, select the customer
 * Go to the list of the products that belong to this customer
 * Select **"Action"**
