@@ -9,6 +9,8 @@
 Note:
 * Make sure all product versions that belong to this product moved correctly to the selected customer
 
-Click on your product and the summary tab is loaded automatically
+Click on your product and the summary tab is loaded automatically, then go to **"Db all versions"**
+![image](https://user-images.githubusercontent.com/58690195/231134871-ca7f5805-03d0-47cf-929b-7357d78fe7d6.png)
+
 ![image](https://user-images.githubusercontent.com/58690195/228896249-d82348b6-48e7-45d0-ac4d-055009efd7a2.png)
 
