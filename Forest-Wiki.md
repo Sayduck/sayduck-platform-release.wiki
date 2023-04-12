@@ -43,5 +43,7 @@ Click on your product and the summary tab is loaded automatically, then go to **
 
 ![image](https://user-images.githubusercontent.com/58690195/231150773-2ead586c-244e-4d10-8b54-ff4562feefdf.png)
 
+# Duplicate a product
 
+![image](https://user-images.githubusercontent.com/58690195/231168241-48c8763d-9148-47b6-b63f-b0ebd648609f.png)
 
