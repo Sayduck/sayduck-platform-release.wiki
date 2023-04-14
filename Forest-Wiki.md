@@ -1,5 +1,7 @@
 Welcome to the Forest handling wiki!
 
+Important note before you continue reading: please always make sure you are working on or editing the correct product version. Most day-to-day actions need to be done using the "**Created**" product version. 
+
 # Product transfer to another customer
 
 * Find the product you are looking for by typing in the search
@@ -52,7 +54,7 @@ Click on your product and the summary tab is loaded automatically, then go to **
 
 # Add user to customer
 * Go to Customers and search for the customer you need
-* Select Users, then the "Plus" sign
+* Select Users, then the "**Plus**" sign
 ![image](https://user-images.githubusercontent.com/58690195/231709857-2d37cdc9-fe92-4df0-a679-84dc1c5888e1.png)
 
 # Export information as CSV
@@ -60,12 +62,20 @@ Click on your product and the summary tab is loaded automatically, then go to **
 *Elements to export: UUID, product names, Preview/Editor links and other available information stored
 
 *Go to Customers and select your customer
-*Without selecting any products, hit "Actions" and select "Export products":
+*Without selecting any products, hit "**Actions**" and select "**Export products**":
 ![image](https://user-images.githubusercontent.com/58690195/232041597-742f03e3-94a8-4766-8140-1ba05cbdf7bc.png)
 
 *If you wish to export only a specific product (or few), you have to use filters. Once filtered out, go to actions and select export.
 
 # Make products go OFFLINE
+*Go to Customers and select the customer
+*Hover on the status of the product which you want to put Offline and the Edit menu appears
+![image](https://user-images.githubusercontent.com/58690195/232047370-a5cb0f05-74db-4e58-b442-2ab8e80edf28.png)
+
+*Select "**Offline**" and hit "**Save**"
+![image](https://user-images.githubusercontent.com/58690195/232048736-e6901bdb-06af-4385-915d-abf146462114.png)
+
+
 
 
 
