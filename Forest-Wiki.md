@@ -44,6 +44,28 @@ Click on your product and the summary tab is loaded automatically, then go to **
 ![image](https://user-images.githubusercontent.com/58690195/231150773-2ead586c-244e-4d10-8b54-ff4562feefdf.png)
 
 # Duplicate a product
-
+* Go to Products
+* Search and find the product you are looking for
+* Select your product
+* Go to "**Actions**" and Press "**Duplicate**"
 ![image](https://user-images.githubusercontent.com/58690195/231168241-48c8763d-9148-47b6-b63f-b0ebd648609f.png)
+
+# Add user to customer
+* Go to Customers and search for the customer you need
+* Select Users, then the "Plus" sign
+![image](https://user-images.githubusercontent.com/58690195/231709857-2d37cdc9-fe92-4df0-a679-84dc1c5888e1.png)
+
+# Export information as CSV
+*Forest has a function "Export"
+*Elements to export: UUID, product names, Preview/Editor links and other available information stored
+
+*Go to Customers and select your customer
+*Without selecting any products, hit "Actions" and select "Export products":
+![image](https://user-images.githubusercontent.com/58690195/232041597-742f03e3-94a8-4766-8140-1ba05cbdf7bc.png)
+
+*If you wish to export only a specific product (or few), you have to use filters. Once filtered out, go to actions and select export.
+
+# Make products go OFFLINE
+
+
 
