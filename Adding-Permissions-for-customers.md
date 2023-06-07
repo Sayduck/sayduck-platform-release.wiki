@@ -1,4 +1,3 @@
-# Adding Permissions for customers
 * Find "Customers" on your left hand side and find the customer by typing the name in the search
 
 ![image](https://user-images.githubusercontent.com/58690195/231136333-d0ac5731-a8ea-4cfe-ba90-aec068ccf489.png)
