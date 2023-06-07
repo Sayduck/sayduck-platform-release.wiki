@@ -1,4 +1,3 @@
-# Add user to customer
 * Go to Customers and search for the customer you need
 * Select Users, then the "**Plus**" sign
 
