@@ -1,0 +1,1 @@
+* Find the product you are looking for and open the product details
