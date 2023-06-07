@@ -1,4 +1,3 @@
-# Duplicate a product
 * Go to Products
 * Search and find the product you are looking for
 * Select your product
