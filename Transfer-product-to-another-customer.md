@@ -1,4 +1,3 @@
-# Transfer product to another customer
 
 * Find the product you are looking for by typing in the search
 * You should find and work only with the **"Created"** version (status column)
