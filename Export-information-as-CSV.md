@@ -1,4 +1,3 @@
-# Export information as CSV
 
 * Forest has a function "Export"
 * Elements to export: UUID, product names, Preview/Editor links and other available information stored
