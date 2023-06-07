@@ -1,4 +1,3 @@
-# Removing Permissions for customers
 * Prior steps are described in the permissions adding page
 * Select the permission you want to remove. Then go to **"Actions"**.
 
